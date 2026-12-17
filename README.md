@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/praveenv2807/leetcode/tree/master/0005-longest-palindromic-substring) |
+| [0141-linked-list-cycle](https://github.com/praveenv2807/leetcode/tree/master/0141-linked-list-cycle) |
 | [0876-middle-of-the-linked-list](https://github.com/praveenv2807/leetcode/tree/master/0876-middle-of-the-linked-list) |
 ## String
 |  |
@@ -35,5 +36,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0141-linked-list-cycle](https://github.com/praveenv2807/leetcode/tree/master/0141-linked-list-cycle) |
 | [0876-middle-of-the-linked-list](https://github.com/praveenv2807/leetcode/tree/master/0876-middle-of-the-linked-list) |
+## Hash Table
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/praveenv2807/leetcode/tree/master/0141-linked-list-cycle) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/praveenv2807/leetcode/tree/master/0141-linked-list-cycle) |
 <!---LeetCode Topics End-->
